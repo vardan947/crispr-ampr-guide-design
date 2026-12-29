@@ -65,7 +65,7 @@ Python 3 with matplotlib for the figures. Scripts and data are provided in the a
 
 The scan found 603 Cas9 targets on the plasmid, one every 8.2 bp, close to the 1-in-8 expected from the probability of NGG on two strands. 98 of them cut inside AmpR. 28 passed all four filters (Figure 1).
 
-![Figure 1. Targets found, targets cutting inside AmpR, and guides passing all filters.](figures/fig2_funnel.png)
+![Figure 1. Targets found, targets cutting inside AmpR, and guides passing all filters.](fig2_funnel.png)
 
 *Figure 1. Targets found, targets cutting inside AmpR, and guides passing all filters.*
 
@@ -84,7 +84,7 @@ A guide can fail more than one filter, so the rejections add up to more than 70.
 |---|---|---|---|---|---|---|---|---|
 | Guides with a unique seed (%) | 8.2 | 49.0 | 87.8 | 99.0 | 100 | 100 | 100 | 100 |
 
-![Figure 2. Percentage of in-gene targets with a unique seed, against seed length.](figures/fig3_seed_sweep.png)
+![Figure 2. Percentage of in-gene targets with a unique seed, against seed length.](fig3_seed_sweep.png)
 
 *Figure 2. Percentage of in-gene targets with a unique seed, against seed length.*
 
@@ -92,7 +92,7 @@ Seeds shorter than 8 bases are often repeated, but from 10 bases upwards every s
 
 ### 3.3 Shuffle control
 
-![Figure 3. Number of Cas9 targets in the real plasmid and in shuffled plasmids (mean of 30, error bar one standard deviation).](figures/fig4_shuffle_control.png)
+![Figure 3. Number of Cas9 targets in the real plasmid and in shuffled plasmids (mean of 30, error bar one standard deviation).](fig4_shuffle_control.png)
 
 *Figure 3. Number of Cas9 targets in the real plasmid and in shuffled plasmids (mean of 30, error bar one standard deviation).*
 
@@ -102,7 +102,7 @@ The shuffled plasmids contained on average 613 targets (standard deviation 21.1)
 
 CRISPOR listed 98 guides inside AmpR, identical in sequence to the 98 found by my scan. Of my 28 kept guides, 24 were marked acceptable (GrafOK), three carried a 'tt' flag and one a 'gcc' flag. Sixty-six of the 98 guides had no off-target site listed in the E. coli genome.
 
-![Figure 4. Every guide inside AmpR: cut position against Doench '16 predicted efficiency. Blue, kept by my filters; grey, rejected. The dashed line marks the half-way position.](figures/fig1_position_vs_score.png)
+![Figure 4. Every guide inside AmpR: cut position against Doench '16 predicted efficiency. Blue, kept by my filters; grey, rejected. The dashed line marks the half-way position.](fig1_position_vs_score.png)
 
 *Figure 4. Every guide inside AmpR: cut position against Doench '16 predicted efficiency. Blue, kept by my filters; grey, rejected. The dashed line marks the half-way position.*
 
