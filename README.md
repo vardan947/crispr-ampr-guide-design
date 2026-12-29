@@ -164,8 +164,7 @@ A reproducible Python pipeline found 603 SpCas9 targets on pBAD30, 98 of them in
 
 ## Acknowledgements and tools
 
-The project structure follows a post by Vardhan Pol (@vardhan.bio). Guide scoring used the CRISPOR web tool. An AI assistant (Claude, Anthropic) was used for explanations, code guidance, debugging and drafting; I ran the analysis and am responsible for the content. [Adjust this statement to your institution's rules on AI use.]
-
+The project structure follows a post by Vardhan Pol (@vardhan.bio). Guide scoring used the CRISPOR web tool. An AI assistant (Claude, Anthropic) was used for explanations, code guidance, debugging and drafting; I ran the analysis and am responsible for the content. 
 ## References
 
 - Concordet J-P, Haeussler M (2018). CRISPOR: intuitive guide selection for CRISPR/Cas9 genome editing experiments and screens. Nucleic Acids Research 46:W242-W245.
@@ -174,7 +173,6 @@ The project structure follows a post by Vardhan Pol (@vardhan.bio). Guide scorin
 - Guzman LM, Belin D, Carson MJ, Beckwith J (1995). Tight regulation, modulation, and high-level expression by vectors containing the arabinose PBAD promoter. Journal of Bacteriology 177:4121-4130.
 - Haeussler M, et al. (2016). Evaluation of off-target and on-target scoring algorithms and integration into the guide RNA selection tool CRISPOR. Genome Biology 17:148.
 - Jinek M, et al. (2012). A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity. Science 337:816-821.
-- [Please check the citation details above against the original papers before submitting.]
 
 ## Appendix A. The 28 guides that passed all filters
 
