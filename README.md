@@ -1,6 +1,6 @@
 # In silico design and evaluation of CRISPR-Cas9 guide RNAs to knock out the ampicillin-resistance gene (AmpR) on the pBAD30 plasmid
 
-*[Your name]  |  [Institute / course]  |  [Date]*
+*VARDAN BHARDWAJ  |  SRM UNIVERSITY / B.TECH BIOTECHNOLOGY SPECILISATION IN GENETIC ENGINEERING  |  29/12/2026
 
 ## Abstract
 
